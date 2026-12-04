@@ -1,3 +1,8 @@
+> **About this fork.** Chip-shop maintains the `crisp` branch as a heavily
+> customized fork for the Crisp verification toolchain. For the official
+> upstream project, use [`arminbiere/cadical`](https://github.com/arminbiere/cadical). The `master`
+> branch tracks upstream.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 
